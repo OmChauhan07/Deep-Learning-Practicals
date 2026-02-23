@@ -1,0 +1,59 @@
+# ============================================================
+# Deep Learning Practicals — Requirements
+# Compatible with Python 3.8+
+# ============================================================
+
+# ── Core Scientific Computing ────────────────────────────────
+numpy>=1.23.0
+pandas>=1.5.0
+scipy>=1.9.0
+
+# ── Deep Learning Framework ──────────────────────────────────
+torch>=2.0.0
+torchvision>=0.15.0
+torchaudio>=2.0.0
+
+# ── Machine Learning Utilities ───────────────────────────────
+scikit-learn>=1.2.0
+
+# ── Visualization ────────────────────────────────────────────
+matplotlib>=3.6.0
+seaborn>=0.12.0
+
+# ── Dataset Download ─────────────────────────────────────────
+kaggle>=1.5.13
+
+# ── Progress Bars ────────────────────────────────────────────
+tqdm>=4.65.0
+
+# ── Experiment Tracking (Optional but Recommended) ───────────
+# Uncomment if you want to use Weights & Biases
+# wandb>=0.15.0
+
+# ── Jupyter Support (Optional) ───────────────────────────────
+# Uncomment if running in Jupyter Notebook
+# jupyter>=1.0.0
+# ipykernel>=6.0.0
+# ipywidgets>=8.0.0
+
+# ============================================================
+# Practical-wise Library Mapping:
+# ------------------------------------------------------------
+# Practical 1 — XOR with MLP
+#   torch, numpy, matplotlib
+#
+# Practical 2 — Optimizer Comparison (Iris)
+#   torch, numpy, matplotlib, seaborn, pandas,
+#   scikit-learn, tqdm
+#
+# Practical 3 — Backpropagation from Scratch (Churn)
+#   numpy, pandas, matplotlib, seaborn,
+#   scikit-learn, kaggle
+#
+# Practical 4 — Gradient Checking
+#   numpy, matplotlib, pandas
+#
+# Practical 5 — CNN (MNIST + CIFAR-10)
+#   torch, torchvision, numpy, matplotlib,
+#   seaborn, scikit-learn
+# ============================================================
